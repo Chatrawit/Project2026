@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export SLUG=project2026)",
+      "Bash(mkdir -p ~/.gstack/projects/$SLUG/designs)",
+      "Read(//c/Users/USER/.gstack/projects/$SLUG/designs/**)"
+    ]
+  }
+}
